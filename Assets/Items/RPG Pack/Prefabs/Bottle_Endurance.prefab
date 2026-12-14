@@ -6005,7 +6005,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1360da3318b8354bbf316b8e52cba0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollectibleCoin
-  itemId: endurance_potion
+  itemId: health_potion
   coinTexture: {fileID: 8400000, guid: 4de94682bbd6e68488895db3303d0ae8, type: 2}
   pointValue: 0
   spinSpeed: 0
